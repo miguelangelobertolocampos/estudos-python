@@ -13,6 +13,7 @@ Repositório dedicado aos códigos desenvolvidos durante os estudos de Python re
 | [`numeros-inteiros.py`](01-fundamentos/numeros-inteiros.py) | Conversão de tipos com `int()` e entrada de dados com `input()` |
 | [`operadores-aritmeticos.py`](01-fundamentos/operadores-aritmeticos.py) | Divisão, módulo, exponenciação e divisão inteira |
 | [`operadores-de-atribuicao.py`](01-fundamentos/operadores-de-atribuicao.py) | Operadores de atribuição composta |
+| [`soma-de-notas.py`](01-fundamentos/soma-de-notas.py) | Soma de notas informadas pelo usuário |
 
 ### 02 — Estruturas condicionais
 | Arquivo | Descrição |
@@ -23,6 +24,7 @@ Repositório dedicado aos códigos desenvolvidos durante os estudos de Python re
 | [`verificador-de-triangulo.py`](02-condicionais/verificador-de-triangulo.py) | Classificação de triângulos |
 | [`sistema-de-velocidade.py`](02-condicionais/sistema-de-velocidade.py) | Classificação de velocidade por faixas |
 | [`login-admin.py`](02-condicionais/login-admin.py) | Autenticação simples de usuário |
+| [`maioridade.py`](02-condicionais/maioridade.py) | Verificação de maioridade |
 
 ### 03 — Estruturas de repetição
 | Arquivo | Descrição |
@@ -45,6 +47,9 @@ Repositório dedicado aos códigos desenvolvidos durante os estudos de Python re
 | [`sistema-de-notas.py`](05-projetos/sistema-de-notas.py) | Cálculo de média ponderada |
 | [`sistema-de-estoque.py`](05-projetos/sistema-de-estoque.py) | Sistema interativo de controle de estoque |
 | [`classificacao-de-filmes.py`](05-projetos/classificacao-de-filmes.py) | Catálogo de filmes com verificação de classificação etária |
+| [`cadastro-de-alunos.py`](05-projetos/cadastro-de-alunos.py) | Cadastro de alunos com cálculo de média |
+| [`cadastro-de-usuario.py`](05-projetos/cadastro-de-usuario.py) | Cadastro completo de usuário |
+| [`cadastro-de-cliente.py`](05-projetos/cadastro-de-cliente.py) | Cadastro completo de cliente |
 
 ### 06 — Avaliações e exercícios de revisão
 | Arquivo | Descrição |
@@ -54,6 +59,25 @@ Repositório dedicado aos códigos desenvolvidos durante os estudos de Python re
 | [`preparatorio-prova.py`](06-avaliacoes-e-provas/preparatorio-prova.py) | Cadastro de alunos e cálculo de médias |
 | [`exercicios-comentados.py`](06-avaliacoes-e-provas/exercicios-comentados.py) | Exercícios de revisão |
 | [`anotacoes-de-estudo.py`](06-avaliacoes-e-provas/anotacoes-de-estudo.py) | Anotações conceituais de estudo |
+
+### 07 — Funções
+| Arquivo | Descrição |
+|---|---|
+| [`funcoes.py`](07-funcoes/funcoes.py) | Definição e chamada de funções |
+| [`soma-de-pares.py`](07-funcoes/soma-de-pares.py) | Soma dos números pares de uma lista |
+| [`soma-de-numeros.py`](07-funcoes/soma-de-numeros.py) | Soma dos números de uma lista |
+| [`calculo-de-media.py`](07-funcoes/calculo-de-media.py) | Cálculo de média de uma lista de números |
+| [`cadastro-de-filmes.py`](07-funcoes/cadastro-de-filmes.py) | Cadastro de filme com dicionário |
+
+### 08 — Cadastros com persistência em JSON
+| Arquivo | Descrição |
+|---|---|
+| [`leitura-de-clientes.py`](08-cadastros-json/leitura-de-clientes.py) | Leitura e exibição de clientes de arquivo JSON |
+| [`leitura-de-funcionarios.py`](08-cadastros-json/leitura-de-funcionarios.py) | Leitura e exibição de funcionários de arquivo JSON |
+| [`cadastro-de-filmes.py`](08-cadastros-json/cadastro-de-filmes.py) | Cadastro de filmes com persistência em JSON |
+| [`cadastro-de-veiculos.py`](08-cadastros-json/cadastro-de-veiculos.py) | Cadastro de veículos com persistência em JSON |
+| [`agenda-de-servicos.py`](08-cadastros-json/agenda-de-servicos.py) | Agendamento de serviços com persistência em JSON |
+| [`cadastro-de-roupas.py`](08-cadastros-json/cadastro-de-roupas.py) | Cadastro de roupas com persistência em JSON |
 
 ## Execução
 
@@ -69,7 +93,7 @@ python 05-projetos/sistema-de-estoque.py
 
 [Português](#estudos-de-python) · [English](#python-studies)
 
-This repository contains the code developed during my Python studies in 2025. The exercises are organized by topic and in progressive learning order, from language fundamentals to small complete systems. The material was originally produced on the OnlineGDB platform during classes.
+This repository contains the code developed during my Python studies in 2025. The exercises are organized by topic and in progressive learning order, from language fundamentals to small complete systems. The material was originally produced during classes, on the OnlineGDB platform and in course exercise repositories, gathered and organized here.
 
 ## Repository structure
 
@@ -79,6 +103,8 @@ This repository contains the code developed during my Python studies in 2025. Th
 - **`04-listas-e-dicionarios/`** — Lists and dictionaries, including their main methods, user lookup and a student registry persisted to a JSON file.
 - **`05-projetos/`** — Small projects: weighted grade average calculation, an interactive inventory control system and a movie catalog with age-rating verification.
 - **`06-avaliacoes-e-provas/`** — Graded assessments, review exercises and study notes.
+- **`07-funcoes/`** — Function definition and calls, including list summation, average calculation and movie registration.
+- **`08-cadastros-json/`** — Registration systems with JSON file persistence: clients, employees, movies, vehicles, service scheduling and clothing.
 
 ## Running the code
 
