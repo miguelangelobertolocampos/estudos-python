@@ -2,7 +2,7 @@
 
 [Português](#estudos-de-python) · [English](#python-studies)
 
-Repositório dedicado aos códigos desenvolvidos durante os estudos de Python realizados em 2025. Os exercícios estão organizados por tema e em ordem progressiva de aprendizado, desde os fundamentos da linguagem até pequenos sistemas completos. O material foi originalmente produzido na plataforma OnlineGDB, durante as aulas.
+Repositório dedicado aos códigos desenvolvidos durante os estudos de Python realizados em 2025. Os exercícios estão organizados por tema e em ordem progressiva de aprendizado, desde os fundamentos da linguagem até pequenos sistemas completos.
 
 ## Estrutura do repositório
 
